@@ -1,0 +1,53 @@
+# Environment variables
+.env.php
+.env
+.env.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# PHP generated files
+*.php~
+*.phtml
+*.phps
+
+# Composer
+vendor/
+composer.lock
+
+# npm/yarn
+node_modules/
+package-lock.json
+yarn.lock
+
+# Logs
+*.log
+logs/
+
+# Exports and uploads
+exports/
+uploads/
+cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Database dumps
+*.sql
+*.dump
+
+# Production builds
+build/
+dist/

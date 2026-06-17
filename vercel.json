@@ -1,0 +1,38 @@
+{
+  "buildCommand": "echo 'Building for Vercel...'",
+  "outputDirectory": "./",
+  "installCommand": "echo 'No npm packages needed'",
+  "env": {
+    "DB_HOST": "@db_host",
+    "DB_NAME": "@db_name",
+    "DB_USER": "@db_user",
+    "DB_PASS": "@db_password"
+  },
+  "functions": {
+    "api/**/*.php": {
+      "runtime": "vercel-php@0.6.0"
+    }
+  },
+  "routes": [
+    {
+      "src": "/auth/(.*)",
+      "dest": "/auth/$1.php"
+    },
+    {
+      "src": "/admin/(.*)",
+      "dest": "/admin/$1.php"
+    },
+    {
+      "src": "/user/(.*)",
+      "dest": "/user/$1.php"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1.php"
+    },
+    {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1"
+    }
+  ]
+}
